@@ -1,0 +1,235 @@
+# Nap Map: the hand-made list. One place per line, fields split by |
+# name|kind|where|address, suburb|F or P|price|ages|hours|tags|tired 1-3|days rule|web|blurb|tip|trust
+# where: "lat,lon", "pg:<id in secret-squirrel>" or "?" (look the address up). A leading ~ means the pin is only close.
+# tags: i indoor, o outdoor, f fenced, w water play, b book first, t toddler area
+# days rule: d=0123456 (0 is Sunday) ; n=1.0,3.6 (1st Sunday, 3rd Saturday) ; m=10-3 (months) ; term ; until=2027-01-31 ; also separated by spaces ; ask = days unknown
+# trust: O official site Dec 2026 ; G family guide or listing from 2026 ; C older or undated, ring first
+## play
+Imagination Kidz|play|-34.94253,138.56326|5/264 Richmond Road, Marleston|P|Ages 1–3: $8.90 school days, $10.90 weekends and holidays. 6–11 months: $2.|0–12|Holidays: Mon–Fri 9:30–4:30, Sat–Sun 9:30–5. In term it closes 2:30 on Mon and Tue.|it|3||https://imaginationkidz.com.au/cafe-entry/|Indoor play centre with a cafe for the grown-ups.|There is an extra 20% charge on public holidays.|O
+Little Rockets Munno Para|play|-34.67082,138.68203|10 Unity Way, Munno Para|P|Ages 1–3: $10 term weekdays, $12 weekends and holidays (3-hour sessions). Under 1 free.|0–12|Mon–Fri 9–4:30|it|3||https://littlerockets.com.au/|Big space-themed play cafe in the north.|Grown-ups get in free.|G
+Little Rockets Barossa|play|~-34.46722,138.99824|Shop 22, 3 Murray Street, Nuriootpa|P|Check the website|0–12|Check the website|it|3|ask|https://littlerockets.com.au/|The Barossa branch, good for a wet day in wine country.||G
+Sea Stars Play Cafe|play|-34.81046,138.61692|3/7 Main Street, Mawson Lakes|P|Check the website|0–10|Check the website|it|3|ask|https://seastarsplaycafe.com.au/|Under-the-sea play cafe with a "Splash Pool" zone just for under 3s.|Weekly messy art sessions too.|O
+miniBOUNCE Marleston|play|-34.94276,138.55873|164 Richmond Road, Marleston|P|From $13.50|Walking to 5 (under 110 cm)|Mon–Thu 9–7, Fri 9–9, Sat 9–7, Sun 9–6|itb|3||https://www.bounceinc.com.au/venues/marleston/|A trampoline zone only for the little ones, so no big kids flying past.|Your child must be able to walk by themselves.|O
+miniBOUNCE Greenacres|play|-34.86995,138.63764|13 Fosters Road, Greenacres|P|From $13.50|Walking to 5 (under 110 cm)|Mon–Thu 9–7, Fri 9–9, Sat 9–7, Sun 9–6|itb|3||https://www.bounceinc.com.au/venues/greenacres/|A small-kids-only trampoline zone in the north-east.|Your child must be able to walk by themselves.|O
+Croc's Playcentre Kilburn|play|-34.87049,138.58388|252 Churchill Road, Kilburn|P|Check the website|0–12|Check the website|it|3|ask||Large play centre with its own area for 4 and under.||G
+Tada Kids Cafe|play|-34.86557,138.58183|Shop 54, 400 Churchill Road, Kilburn|P|Check the website|0–6|Check the website|it|2|ask|https://playandgo.com.au/tada-kids-cafe-kilburn-review/|Calm cafe made for smaller kids, with a giant ball pit and gentle slides.||G
+Funtopia Prospect|play|-34.8743,138.60319|259 Main North Road, Sefton Park|P|Check the website|1–12|Check the website|it|3|ask|https://funtopiaworld.com.au/|Huge playground with an enclosed toddler world.||G
+Wacky Warehouse|play|-34.87607,138.68598|162 Gorge Road, Newton|P|Check the website|1–12|Check the website|it|3|ask||Indoor play centre in the north-east.||G
+Lollipop's Croydon|play|-34.89815,138.5628|449 Port Road, Croydon|P|Check the website|0–11|Check the website|it|3|ask|https://lollipopsplayland.com.au/find_lollipops/croydon/|Play centre with a dedicated toddler area.||G
+Inflatable World Modbury|play|-34.82004,138.68248|42 Famechon Crescent, Modbury North|P|Check the website|2 and up|Check the website|ib|3|ask|https://inflatableworldoz.com.au/venue/modbury/|A room full of jumping castles.||G
+Inflatable World Morphett Vale|play|-35.11057,138.52263|205 Main South Road, Morphett Vale|P|Check the website|2 and up|Check the website|ib|3|ask|https://inflatableworldoz.com.au/venue/morphett-vale/|Jumping castles for days when they need to bounce off something soft.||G
+Inflatable Zone|play|-35.07407,138.59156|The Hub, Park Avenue, Aberfoyle Park|P|Check the website|3 and up (2s with a grown-up right beside them)|Sessions at 10:30, 12:00 and 1:30. Closed until Mon 4 Jan 2027.|ib|3|ask|https://inflatablezone.com.au/|Blow-up slides and castles in 90-minute sessions.|Bring grip socks, or buy a pair for $2.50.|O
+Flip Out Elizabeth|play|-34.69214,138.68646|Elizabeth|P|Check the website|2 and up|Mon–Thu 9–6, Fri 9–7, Sat 9–8, Sun 9–6|ib|3||https://www.flipout.com.au/locations/elizabeth|Trampoline park in the north.|Ask which sessions are for little kids only.|O
+AFL Max Mini Max|play|-34.93736,138.52528|32 Butler Boulevard, Adelaide Airport|P|Check the website|Toddlers and preschoolers|Set session times|ib|3|ask|https://aflmax.com.au/|Footy-themed active play, with sessions for small kids.||G
+Cheeky Monkey Cafe|play|-35.07986,138.867|49 Victoria Road, Mount Barker|P|Check the website|0–8|Mon–Fri 9–3, Sat–Sun 9–4|it|2||https://cheekymonkeycafe.com.au/|Hills play cafe with coffee on tap.||O
+Impact KidsWorld|play|~-34.49853,138.98654|7 Seigersdorf Road, Nuriootpa|P|Check first|0–12|Check first|it|3|ask||Indoor play in the Barossa.||C
+The Little Southern Village|play|~-35.07103,138.55409|O'Halloran Hill|P|Check first|0–7|Check first|it|1|ask|https://playandgo.com.au/the-little-southern-village-indoor-play-cafe-ohalloran-hill-review/|Pretend-village play cafe that's calm rather than crazy.||G
+Quench Cafe|play|~-34.8240,138.6860|Modbury North|P|Check first|0–8|Check first|it|2|ask||Cafe with an indoor play area.||C
+Green Monkeys|play|-34.85123,138.49494|1 Causeway Road, New Port|P|Check first|Preschoolers|Mon and Wed 9–11 in term (2024 info)|i|3|d=13 term||Morning active play for preschoolers.||C
+Riverside Salvos Play|play|-34.59401,138.75123|17 Edith Street, Gawler East|P|Check first|0–6|Check first|it|2|ask||Community indoor play in Gawler.||C
+We Rock the Spectrum|play|~-35.13868,138.48563|Christies Beach|P|Check the website|All ages|Check the website|it|2|ask|https://werockthespectrumchristiesbeach.com.au/|Sensory gym built for kids of all abilities, with swings and quiet spots.||G
+The Beachouse|play|-34.9792,138.5114|Colley Terrace, Glenelg|P|Free to walk in, pay per ride|2 and up|Daily 9:30–8 (slides and boats stop at 6)|io|3||https://thebeachouse.com.au/|Beachside fun park with an old carousel and small kiddie rides.|New Year's Eve it shuts at 5.|O
+B.Curious Kids Creative Studio|arts|-34.86819,138.51199|96 Tapleys Hill Road, Royal Park|P|Check first|Toddlers and preschoolers|Set sessions|ib|1|ask||Messy play that somebody else cleans up.||G
+## animals
+Adelaide Zoo|animals|-34.9134,138.6074|Frome Road, Adelaide|P|Under 4 free. Child 4–14 $27, adult $49.50.|All ages|Daily 9:30–5|ot|3||https://www.adelaidezoo.com.au/|Pandas, a children's zoo with animals to pat, and a big nature playground.|Go straight to the playground end if energy is running low.|G
+Cleland Wildlife Park|animals|-34.9663,138.6955|365 Mount Lofty Summit Road, Crafers|P|Under 4 free. Child 4–15 $20, adult $35.80, family $94.|All ages|Daily 9:30–5, last entry 4:30. Shut Christmas Day and extreme fire days.|o|3||https://www.clelandwildlifepark.sa.gov.au/|Wander among kangaroos and hand-feed them.|Bird flu rules are changing some feeding and visits, so read their page first. Puggle Play (under 2) and Bush Buddies (2–4) run in term.|O
+Gorge Wildlife Park|animals|-34.8418,138.8143|30 Redden Drive, Cudlee Creek|P|Child 3–15 $15, adult $26, family $72. Under 3 not listed.|All ages|Daily 9–4:30, shut Christmas Day|o|3||https://gorgewildlifepark.com.au/|Family-run park where you can hold or pat a koala at 11:30 and 2:30.||O
+Monarto Safari Park|animals|-35.1000,139.1679|63 Monarto Road, Monarto|P|Under 4 free. Child 4–14 $27, adult $49.|All ages|Check the website|otwb|3||https://www.monartosafari.com.au/|Giraffes, lions and elephants, plus a playground and splash area at the visitor centre.|Book before you drive out: tickets aren't sold at the gate.|G
+Hahndorf Farm Barn|animals|~-35.0205,138.7995|2282 Mount Barker Road, Hahndorf|P|Check the website. Ride and feed bundle $19 on top.|1–10|Daily 10–4, shows at 11 and 2:30|iot|3||https://www.farmbarn.com.au/|Pat, feed and brush farm animals. Mini diggers too.|Pony rides are for age 2 and up, and stop on very hot days.|O
+Goolwa Animal Farm|animals|~-35.4756,138.7392|85 Airport Road, Goolwa|P|Check the website|All ages|Check the website|ot|2|ask|https://www.goolwaanimalfarm.com.au/|Friendly farm animals to pat and feed on the south coast.||G
+Urimbirra Wildlife Park|animals|-35.51703,138.63113|10 Welch Road, Victor Harbor|P|Check the website. Animal feed is $1.|All ages|Daily 10–4, shut Christmas Day|o|3||https://www.urimbirra.com.au/|Kangaroos and emus that eat out of your hand. Koala pats at 11 and 2.||O
+Softfoot Alpacas|animals|~-35.5200,138.6200|Hindmarsh Valley, near Victor Harbor|P|Check first|All ages|Check first|ob|1|ask||Meet and feed alpacas with very good haircuts.||C
+Narnu Farm|animals|-35.50652,138.83009|Hindmarsh Island|P|Check first|All ages|Check first|ob|2|ask||Old-style farm with ponies and animals to feed.||C
+Donkey Discovery|animals|~-35.0289,138.8097|Hahndorf|P|Check first|All ages|By booking|ob|1|ask||Brush and cuddle friendly donkeys.||C
+Hamdorf Guinea Pig Cafe|animals|~-35.02885,138.80967|Main Street, Hahndorf|P|Check first|All ages|Check first|ib|1|ask||Sit down, get a guinea pig. That's the whole idea.||G
+Warrawong Wildlife Sanctuary|animals|-35.03756,138.73448|47 Stock Road, Mylor|P|Check first|2 and up|Check first|ob|2|ask||Bush tracks with bandicoots and other shy natives.||C
+Big Rocking Horse and Animal Park|animals|-34.82108,138.8918|Torrens Valley Scenic Drive, Gumeracha|P|Animal park $7, under 4 free. Climb the horse for $2.|All ages|Check the website|o|2|ask|https://www.thebigrockinghorse.com.au/|A rocking horse as tall as a building, with farm animals out the back.|A bag of animal feed is $3.|O
+Beerenberg Strawberry Farm|nature|-35.03811,138.81777|Mount Barker Road, Hahndorf|P|Small entry fee plus what you pick|All ages|Picking season is roughly Nov to April|o|2|m=11-4|https://www.beerenberg.com.au/|Pick your own strawberries. Most won't make it to the car.|Check the patch is open that day.|C
+## trains
+National Railway Museum|trains|-34.84606,138.50891|76 Lipson Street, Port Adelaide|P|Under 5 not listed. Child 5–15 $7, adult $19, family $44.|All ages|Daily 10–4:30, shut Christmas Day|io|3||https://nrm.org.au/|Climb aboard giant old engines. A little train ride comes with your ticket.||O
+Penfield Park Miniature Railway|trains|~-34.7402,138.6407|Woomera Avenue, Edinburgh|P|$12 each, under 3 free|All ages|Last Sunday Jan–Nov 12–4:30. Holiday Wednesdays 11–3. Second Saturday nights Oct–Mar 6–9.|o|2|n=L.0@1-11,2.6@10-3 wedhols|https://playandgo.com.au/penfield-park-railway-train-rides/|Ride-on trains on a track nearly 2 km long.|Everyone needs closed shoes.|G
+Morphett Vale Railway|trains|~-35.12261,138.5422|Wilfred Taylor Reserve, Wheatsheaf Road, Morphett Vale|P|About $8 each, under 2 free|All ages|2nd and 4th Sunday 1–4:30|o|2|n=2.0,4.0|https://mvrail.org.au/|Small steam and diesel trains through the trees.|Closed shoes only. There's a playground right beside it.|G
+SASMEE Park Trains|trains|-34.95656,138.58668|Millswood Crescent, Millswood|P|$13 each, under 3 free. Ride as much as you like.|All ages|1st Sunday and 3rd Saturday|ob|2|n=1.0,3.6|https://playandgo.com.au/sasmee-park-adelaide-miniature-train-rides/|Tiny steam trains that circle a pond.|Closed shoes only. They don't run above 35°.|G
+Adelaide Miniature Steam Railway|trains|~-34.87436,138.58586|370 Regency Road, Prospect|P|Entry covers all rides, check price|All ages|4th Sunday 1–4|o|2|n=4.0|https://playandgo.com.au/trains-in-adelaide-miniature-trains/|Mini steam trains with mini buildings along the way.|Wear closed shoes.|G
+Roseworthy Railway Club|trains|~-34.52885,138.68512|Mudla Wirra Road, Roseworthy|P|Check first|All ages|Apr–Oct: 3rd Sunday 12:30–4:30. Nov–Mar: 3rd Saturday 6–9 pm.|o|2|n=3.0@4-10,3.6@11-3|https://playandgo.com.au/trains-in-adelaide-miniature-trains/|Mini railway on the uni campus near Gawler, with a canteen.||G
+Semaphore Steam Train|trains|-34.8390,138.4775|Semaphore Jetty, Semaphore|P|Check the website|All ages|Weekends and school holidays in the warm months|o|1|ask until=2027-01-31|https://nrm.org.au/|A small steam train that chugs beside the beach to Fort Glanville.|It shuts at the end of January 2027 while the foreshore is fixed.|O
+Glenelg Tram|trains|-34.98035,138.51168|Moseley Square, Glenelg|P|Normal bus and tram fare. Small kids free.|All ages|Every day|io|1||https://www.adelaidemetro.com.au/|Ride from the city to the sea. The trip is the activity.|Tram rides between Brighton Road and Moseley Square are free.|C
+Victor Harbor Horse Tram|trains|-35.5572,138.6252|The Causeway, Victor Harbor|P|Kids free with a paying adult (2 per adult) right now|All ages|Most days, times change daily|o|1|ask|https://www.horsedrawntram.com.au/|A big Clydesdale pulls you across the sea to Granite Island.|Buy tickets from the driver, not online.|O
+Cockle Train|trains|-35.5046,138.7853|Goolwa Station, Goolwa|P|Under 4 free, check the rest|All ages|Wed, Sat, Sun, plus every day in school holidays|io|1|d=036 hols|https://www.steamrangerheritagerailway.org/|Old-fashioned train along the cliffs from Goolwa to Victor Harbor.|You can also hop on at Port Elliot. No booking, just buy at the station.|G
+Adelaide Tramway Museum|trains|-34.7346,138.5486|St Kilda Road, St Kilda|P|Check first|All ages|Check first, usually Sundays|io|2|d=0||Old trams you can ride, right near the giant St Kilda playground.||C
+## culture
+South Australian Museum|arts|-34.9207,138.6032|North Terrace, Adelaide|F||All ages|Daily 10–5, shut Good Friday and Christmas Day|i|2||https://www.samuseum.sa.gov.au/|Whales, lions and a room full of creatures behind glass. Free and air-conditioned.|The hands-on Discovery Centre opens Wed, Fri, Sat and Sun 10:30–2:30.|O
+Art Gallery of South Australia|arts|-34.92063,138.60397|North Terrace, Adelaide|F||2 and up|Daily 10–5, shut Christmas Day|i|1||https://www.agsa.sa.gov.au/|Big, calm rooms and things to point at. Good for a short, quiet visit.|First Sunday of the month 11–3 is a free kids' art day. It's pitched at ages 3 and up.|O
+Little Library|books|-34.9206,138.6023|State Library, North Terrace, Adelaide|F||0–11|Mon–Fri 10–6, Sat 10–5, Sun 12–5. Shut public holidays.|it|1|noph|https://www.slsa.sa.gov.au/little-library|Brand new kids' library inside the State Library, opened in August 2026.||O
+Australian Space Discovery Centre|arts|-34.92049,138.60877|McEwin Building, Lot Fourteen, North Terrace, Adelaide|F||3 and up|School holidays: daily 10–5. Term: Sat–Sun 10–5. Shut public holidays.|i|1|d=06 hols noph|https://www.space.gov.au/plan-your-visit|Space suits, buttons and big screens for small astronauts.||O
+Artspace at the Festival Centre|arts|-34.91958,138.59779|Festival Drive, Adelaide|F||2 and up|Check what's on|i|1|ask|https://www.adelaidefestivalcentre.com.au/|Art shows and drop-in making, right by the river.||C
+SA Maritime Museum|arts|-34.8431,138.5063|126 Lipson Street, Port Adelaide|P|Check the website|2 and up|Daily 10–5, shut Christmas Day|i|2||https://www.history.sa.gov.au/visit/sa-maritime-museum/visitor-information|Climb on a full-size ship indoors, then watch the real ones outside.||O
+Carrick Hill Story Book Trail|nature|-34.9792,138.6320|46 Carrick Hill Drive, Springfield|F||1–8|Wed–Sun and public holidays 10–4:30|o|2|d=03456 ph|https://www.carrickhill.sa.gov.au/|A garden trail where scenes from storybooks hide among the trees.|The house costs extra. The garden trail doesn't.|G
+Event Cinemas Little Kids Screenings|arts|-35.01693,138.54579|Westfield Marion, Oaklands Park|P|Check the website|1–6|Set sessions|ib|1|ask|https://www.eventcinemas.com.au/|Movies with the lights up a bit and nobody cross about wriggling.||G
+## water
+Adelaide Aquatic Centre|water|-34.9015,138.5913|Jeffcott Road, North Adelaide|P|Child 4–15 $7.80, adult $9.50, family $28. Under 4 not listed.|All ages|Check holiday hours|iowt|3||https://adelaideaquaticcentre.com.au/|All-new pools, with a toddler pool kept at bath-like 32°.|Slides cost extra and are for 5 and up. Aqua Sensory Play for under 3s is $13.|O
+SA Aquatic and Leisure Centre|water|-35.0126,138.5419|443 Morphett Road, Oaklands Park|P|Check the website|All ages|Check the website|iwt|3||https://saaquatic.ymca.org.au/|Indoor leisure pool with shallow water and sprays.|Some of the leisure pool is being fixed up. Check the notices.|O
+Aquadome|water|-34.7216,138.6664|1 Crockerton Road, Elizabeth|P|Check the website|All ages|Check the website|iwt|3|||Indoor pools in the north, open all year.||G
+The ARC Campbelltown|water|-34.88463,138.65744|531 Lower North East Road, Campbelltown|P|Check the website|All ages|Check the website|iwt|3|||Warm indoor pool with shallow play water.||G
+Fleurieu Aquatic Centre|water|-35.5252,138.6508|4 Ocean Road, Chiton|P|Check the website|All ages|Check the website|iwt|3|||Indoor pools between Victor Harbor and Port Elliot.||G
+Noarlunga Aquatic Centre|water|-35.1408,138.4902|David Witton Drive, Noarlunga Centre|P|Check the website|All ages|Check the website|iw|3|||Fresh from a big makeover. It reopened in December 2026.||G
+Thebarton Aquatic Centre|water|-34.9166,138.5633|1 Meyer Street, Torrensville|P|Check the website|All ages|Check the website|iw|3|||Indoor pool close to the city.||G
+Salisbury Aquatic Centre|water|-34.7577,138.6385|Happy Home Drive, Salisbury North|P|Check the website|All ages|Indoor pools all year, outdoor area Oct–Apr|iowt|3|||Splash pad and slides outside, warm water inside.||G
+Burnside Pool (George Bolton)|water|-34.9367,138.6574|Greenhill Road, Hazelwood Park|P|Check the website|All ages|Late Sep to autumn|owb|3|m=10-3||Outdoor pools heated to 27°, next to a lovely park.|Book your 3-hour spot online.|G
+Norwood Swimming Centre|water|-34.9238,138.6421|Phillips Street, Kensington|P|Check the website|All ages|Mid Oct to autumn|ow|3|m=11-3||Old-school pool with a shaded toddler pool.|No booking needed.|G
+Payneham Memorial Swimming Centre|water|-34.89303,138.64199|194 OG Road, Felixstow|P|Check the website|All ages|Check the website|iowt|3|||Rebuilt in 2026, with a splash area that has no deep water at all.||G
+Unley Swimming Centre|water|-34.9511,138.5841|Ethel Street, Forestville|P|Check the website|All ages|12 Sep 2026 – 25 Apr 2027|ow|3|m=10-4||Outdoor pools with a toddler pool.||G
+Waterworld|water|-34.82175,138.69652|Golden Grove Road, Ridgehaven|P|Check the website|All ages|Late Sep to autumn|ow|3|m=10-3||Splash pad, waterslides and shallow water.|No booking needed.|G
+Woodside Splash Park and Pool|water|~-34.9534,138.8760|8 Nairne Road, Woodside|P|Check the website|All ages|Nov to autumn. The pool only opens when it's 25° or more.|ow|3|m=11-3|https://kidsinadelaide.com.au/woodside-splash-park/|A newish splash park up in the Hills.||G
+Murray Bridge Swimming Centre|water|~-35.12036,139.27306|Adelaide Road, Murray Bridge|P|Check the website|All ages|Late Oct to autumn|ow|3|m=11-3||Shaded toddler pool and small-kid water toys.||G
+Nuriootpa Pool|water|-34.4722,138.9987|Kokoda Road, Nuriootpa|P|Check the website|All ages|18 Nov 2026 – 18 Apr 2027. Afternoons open when it's 25° or more.|ow|3|m=12-3||The Barossa's summer cool-off spot.||G
+## beaches
+Glenelg Beach|beach|-34.9803,138.5095|Moseley Square, Glenelg|F||All ages|Any time|ow|3|||Soft sand, gentle water, and a tram that ends at the beach.|The foreshore playground has water play.|C
+Semaphore Beach|beach|-34.8381,138.4765|Esplanade, Semaphore|F||All ages|Any time|ow|3|||Wide sand, a jetty, two playgrounds and a summer carnival.||C
+Henley Beach|beach|-34.91963,138.4930|Henley Square, Henley Beach|F||All ages|Any time|ow|3|||Shallow water beside a square full of ice cream.||C
+Largs Bay Beach|beach|-34.82436,138.4850|Esplanade, Largs Bay|F||All ages|Any time|ow|2|||Quiet and flat, with an ice-cream-themed playground close by.||C
+Brighton Beach|beach|-35.01745,138.5135|Esplanade, Brighton|F||All ages|Any time|ow|3|||Calm water and a jetty to stomp along.||C
+Moana Beach|beach|-35.1990,138.4705|Esplanade, Moana|F||All ages|Any time|ow|3|||Wide, sandy southern beach.|Stay between the flags, waves can get bigger here.|C
+Port Noarlunga Beach|beach|-35.14909,138.4675|Esplanade, Port Noarlunga|F||All ages|Any time|ow|3|||A reef takes the punch out of the waves, so it's often calm.||C
+Horseshoe Bay|beach|-35.5329,138.6855|Port Elliot|F||All ages|Any time|ow|3|||Sheltered, curved bay on the south coast.|Holidays get busy, so go early.|C
+## nature
+Adelaide Botanic Garden|nature|-34.9184,138.6114|North Terrace, Adelaide|F||All ages|Daily from morning to near sunset|o|2||https://www.botanicgardens.sa.gov.au/visit/adelaide-botanic-garden|Ducks, giant lily pads and paths made for running.|Stay back from the ponds with fast walkers.|G
+Mount Lofty Botanic Garden|nature|-34.9867,138.7155|Piccadilly|F||All ages|Daytime, daily|o|2||https://www.botanicgardens.sa.gov.au/|Cool, shady and full of leaves to kick.|Parking costs a little. The paths are steep in parts.|C
+Wittunga Botanic Garden|nature|-35.0232,138.6082|Shepherds Hill Road, Blackwood|F||All ages|Daytime, daily|o|2||https://www.botanicgardens.sa.gov.au/|Gentle garden with its own nature play space.||C
+Morialta and Mukanthi Playspace|nature|-34.8974,138.6930|Stradbroke Road, Woodforde|F||2 and up|Daytime, daily|ow|3||https://www.parks.sa.gov.au/parks/morialta-conservation-park|Giant nest, stepping stones and a creek to poke with sticks.|The walk to First Falls is flat and pram friendly. Shut on extreme fire days.|G
+Belair National Park|nature|-35.0094,138.6472|Upper Sturt Road, Belair|P|$14.40 a car. Free if you walk or ride in.|All ages|Daytime, daily|o|3||https://www.parks.sa.gov.au/parks/belair-national-park|Adventure playground, duck lake and lots of space to run.|The train stops at the park gate.|O
+Glenthorne National Park Playground|nature|pg:node/11264187410|South Road, O'Halloran Hill|F||1–10|Daytime, daily|o|3||https://www.parks.sa.gov.au/|Big nature playground in Adelaide's newest national park.||G
+Cobbler Creek Playground|nature|pg:way/448739004|Smith Road, Salisbury East|F||1–10|Daytime, daily|o|3||https://www.parks.sa.gov.au/|Bushy playground in the north with short walks around it.||G
+Waterfall Gully|nature|-34.97072,138.68168|Waterfall Gully Road, Waterfall Gully|F||All ages|Daytime, daily|o|1|||A big waterfall only a few steps from the car.|Don't try the climb to Mount Lofty with a toddler. Early is best for parking.|G
+Laratinga Wetlands|nature|-35.0710,138.8834|Bald Hills Road, Mount Barker|F||All ages|Any time|o|2|||Flat loop around ponds full of birds.||C
+Oaklands Wetland|nature|pg:way/993627774|Oaklands Road, Oaklands Park|F||All ages|Any time|o|2|||Boardwalks, birds and a playground.||C
+## playgrounds
+Bush Magic Playground|playground|pg:way/174294978|Corner Jeffcott Road and Fitzroy Terrace, North Adelaide|F||1–8|Any time|of|3||https://playandgo.com.au/?s=bush+magic|Fenced old favourite in the parklands, next to the Aquatic Centre.||G
+Marshmallow Park|playground|pg:way/333402169|Glen Osmond Road, Adelaide|F||1–10|Any time|of|3|||Squishy hills, bright colours and a fence.||G
+Princess Margaret Playground|playground|pg:node/1240747100|Byron Road, Black Forest|F||1–8|Any time|of|2|||Fenced, and right beside the train line. Wave to the drivers.||G
+Helicopter Park (Glover North)|playground|pg:relation/20408976|Lefevre Terrace, North Adelaide|F||1–8|Any time|of|3|||Fenced park with a helicopter to fly.||G
+Matilda's Playground, Linde Reserve|playground|-34.9118,138.6283|Nelson Street, Stepney|F||1–8|Any time|of|2|||Fenced playground in a green pocket with a creek.||G
+James Coke Park|playground|pg:way/405393609|Coke Street, Norwood|F||1–6|Any time|of|2|||Just behind The Parade shops. A top pick for small ones.||G
+The Gums|playground|pg:way/1216421484|Shakespeare Avenue, Tranmere|F||1–10|Any time|of|2|||Fenced playground under big gum trees.||G
+Glenunga Hub Playground|playground|pg:way/1155765131|L'Estrange Street, Glenunga|F||0–6|Any time|ofw|2|||Water play that even small hands can work. A guide-writers' favourite for babies and toddlers.||G
+Gurners Reserve|playground|pg:node/6434800008|College Drive, Rostrevor|F||1–8|Any time|of|2|||Big, quiet reserve with a full fence and huge trees.||G
+Knightsbridge Reserve|playground|-34.9319,138.6563|Rochester Street, Leabrook|F||1–8|Any time|of|2|||Freshly upgraded, and still easy for toddlers.||G
+Lightsview Toddler Playground|playground|pg:way/790623877|Welsh Road, Lightsview|F||0–5|Any time|of|2|||Made for toddlers from the ground up. Fully fenced.|No toilets here.|G
+Croydon Train Park|playground|pg:way/227588783|1 Day Terrace, Croydon|F||1–8|Any time|of|2|||Train-themed and fenced, with real trains stopping next door.||G
+Semaphore Foreshore (the crab one)|playground|~-34.8330,138.4785|Wonga Park Reserve, Esplanade, Semaphore|F||1–8|Any time|of|3|||Fenced play by the sand, with a crab to climb.||G
+Largs Bay Ice Cream Playspace|playground|pg:way/191373148|Esplanade, Largs Bay|F||1–8|Any time|of|2|||Ice-cream-themed playground by the sea. Yes, they'll ask for one.||G
+Apex Park West Beach|playground|pg:way/1320070574|Burbridge Road, West Beach|F||1–10|Any time|of|3|||Popular fenced playground on the way to the beach.||G
+Dora Gild Playground|playground|pg:way/104640424|Churchill Avenue, Clarence Park|F||1–8|Any time|of|2|||Hidden, shady and off the main road.||G
+Jervois Street Reserve|playground|~-34.9744,138.5600|Jervois Street, South Plympton|F||1–8|Any time|of|2|||Neighbourhood park with a proper fence.||G
+Jubilee Park Fort|playground|pg:way/1133465006|Saltfleet Street, Port Noarlunga|F||2–12|Any time|of|3|||A many-storey wooden fort. Ambitious toddlers will need a spotter.||G
+Leicester Street Playground|playground|pg:node/1448669700|Leicester Street, Parkside|F||0–6|Any time|of|2|||Small, fenced and just right for new walkers.||G
+Orphanage Park|playground|pg:node/1314675250|Mitchell Street, Millswood|F||1–10|Any time|of|2|||Leafy fenced favourite with room to run.||G
+Steamroller Park|playground|pg:node/285906068|Mount Barker Road, Stirling|F||1–10|Any time|of|2|||Fenced Hills playground with a real old steamroller.||G
+Apex Park Hawthorndene|playground|pg:node/4867445721|Suffolk Road, Hawthorndene|F||1–10|Any time|of|3|||Fenced playground in a leafy valley.||G
+Walkerville Oval Playground|playground|pg:node/9608125175|Smith Street, Walkerville|F||1–10|Any time|of|2|||Fenced playground beside the oval.||G
+Hendrie Street Inclusive Playground|playground|pg:way/1231847752|Hendrie Street, Park Holme|F||All ages|Any time|of|3|||Built so every kid can join in. Fenced.||G
+Quentin Kenihan Playspace|playground|pg:way/1505021552|Rymill Park, Adelaide|F||All ages|Any time|of|3|||Big inclusive playground in the city, with a fence.||G
+Prospect Enchanted Garden|playground|pg:way/871043746|Prospect Memorial Gardens, Main North Road, Prospect|F||1–8|Any time|of|2|||Fairy-tale playground with secret garden corners.||G
+Edinburgh Reserve|playground|~-34.83078,138.68359|North East Road, Modbury|F||All ages|Any time|of|2|||Fenced and easy to get around with wheels.||G
+Barrans Reserve|playground|pg:way/1320070617|Chasewater Street, Lower Mitcham|F||1–10|Any time|of|2|||Has a separate nature area just for toddlers.||G
+Hart's Mill Playground|playground|pg:way/436084333|Mundy Street, Port Adelaide|F||1–10|Any time|ofw|3|||Fenced play by the old flour mill and the river.||G
+Thomas Harkness Reserve|playground|pg:node/14111565932|Third Street, Brompton|F||1–8|Any time|of|2|||Fenced inner-west playground.||G
+McLauchlan Road Playground|playground|pg:c-34.87151,138.64809|McLauchlan Road, Windsor Gardens|F||1–8|Any time|of|2|||Fully fenced with native plants all around.||G
+GT Fisher Train Playground|playground|pg:way/120676808|Flinders Parade, Victor Harbor|F||1–8|Any time|of|3|||Fenced train-themed playground right on the foreshore.||G
+Keith Stephenson Park|playground|pg:node/6902280830|Adelaide Road, Mount Barker|F||1–10|Any time|of|3|||Fully fenced and newly updated.||G
+Majestic Drive Train Playground|playground|~-35.0867,138.8684|Majestic Drive, Mount Barker|F||1–6|Any time|of|2|||Hidden train playground among the new houses.||G
+The Hive (the bee one)|playground|pg:node/10611718673|Stanley Street, Glengowrie|F||1–8|Any time|of|2|||Bee-themed and fenced. Buzzing is free.||G
+Wilfred Taylor Nature Playspace|playground|pg:way/1091399092|Wheatsheaf Road, Morphett Vale|F||1–10|Any time|of|3|||Nature play next to the miniature trains.||G
+Virginia Playground|playground|pg:node/9738662908|Old Port Wakefield Road, Virginia|F||1–10|Any time|of|2|||Fenced playground out north.||G
+St Kilda Adventure Playground|playground|pg:way/868226548|Fooks Terrace, St Kilda|F||2–12|Any time|o|3||https://www.salisbury.sa.gov.au/|The giant one: castle, pirate ship and enormous slides.|Stay close, a lot of it is built for bigger kids. Slides get hot in summer.|C
+Bonython Park|playground|pg:c-34.91678,138.58043|Port Road, Adelaide|F||1–12|Any time|ow|3|||Water play, ducks and heaps of grass by the river.|Not fenced.|G
+Wombat Waterhole, Hazelwood Park|playground|pg:node/2189586696|Howard Terrace, Hazelwood Park|F||1–8|Any time|ow|2|||Creek-style water play under huge trees.|Not fenced.|G
+Tusmore Park|playground|pg:way/1056366235|Stirling Street, Tusmore|F||1–8|Any time|o|2|||Shady playground and a creek.|The free wading pool is shut for repairs all of summer 2026/27.|G
+Thorndon Park|playground|pg:way/502523169|Hamilton Terrace, Paradise|F||1–12|Daytime, daily|ow|3|||Big playground, free water play and a lake with ducks.||G
+Civic Park|playground|pg:way/192383653|North East Road, Modbury|F||1–12|Any time|ow|3|||Water play and a big playground opposite the shops.||G
+Angus Neill Reserve|playground|pg:way/1287643383|Esplanade, Seacliff|F||1–10|Any time|ow|3|||Sandy water play right on the beachfront.||G
+Heron Way Reserve|playground|pg:node/10968582405|Heron Way, Hallett Cove|F||1–12|Any time|ow|3|||Clifftop playground with water play and a sea view.||G
+Point Malcolm Reserve|playground|pg:way/211640259|Military Road, Semaphore Park|F||1–10|Any time|ow|2|||Water play next to the beach.||G
+Kings Reserve|playground|pg:node/3641777537|Ashwin Parade, Torrensville|F||1–12|Any time|ow|3|||Water play and wide lawns close to the city.||G
+Seaside Park|playground|-35.21842,138.47526|Seaside Moana|F||1–10|Any time|ow|2|||Climb aboard a pirate ship by the sea. There's water play too.||G
+Playford Alive Town Park|playground|pg:way/543627233|Peachey Road, Munno Para|F||1–12|Any time|ow|3|||Big northern playground with water play.||G
+The Paddocks|playground|pg:node/13084404064|Bridge Road, Para Hills West|F||1–12|Any time|ow|3|||Water play and wetlands to explore.||G
+Yitpi Yartapuultiku|playground|-34.85132,138.5005|Old Port Road, Port Adelaide|F||All ages|Any time|ow|2|||New Aboriginal cultural centre with an outdoor nature play area.||G
+Roy Marten Park|playground|pg:c-34.80863,138.49551|Mersey Road, Taperoo|F||1–12|Any time|ow|3|||Water play on the Lefevre Peninsula.||G
+Glenelg Foreshore Playspace|playground|pg:way/1163541735|Colley Terrace, Glenelg|F||1–10|Any time|ow|3|||Play and splash with the beach right behind you.||G
+## books
+Burnside Library|books|-34.9387,138.6436|401 Greenhill Road, Tusmore|F||0–5|Library hours|it|1|||Story sessions for babies, toddlers and preschoolers. Toy library too.||C
+Mitcham Library|books|-34.97298,138.60859|154 Belair Road, Hawthorn|F||0–5|Library hours|it|1|||Stories, Little Movers and Babytime. Toy library too.||C
+Unley Library|books|-34.9507,138.6079|181 Unley Road, Unley|F||0–5|Library hours|it|1|||Storytime, plus toys you can borrow.||C
+Goodwood Library|books|-34.95081,138.58993|101 Goodwood Road, Goodwood|F||0–5|Library hours|it|1|||Friendly local library with stories and wriggle sessions.||C
+Coventry Library|books|-35.0054,138.71757|63 Mount Barker Road, Stirling|F||0–5|Library hours|it|1|||Hills library with bouncing, rhymes and stories.||C
+St Peters Library|books|-34.91105,138.62602|101 Payneham Road, St Peters|F||0–5|Library hours|it|1|||Storytime and Baby Bounce.||C
+Payneham Library|books|-34.89145,138.64229|2 Turner Street, Felixstow|F||0–5|Library hours|it|1|||Storytime and Baby Bounce, close to the new pool.||C
+Tynte Street Library|books|-34.90621,138.59384|176 Tynte Street, North Adelaide|F||0–5|Library hours|it|1|||Family Storytime in an old post office building.||C
+Port Adelaide Library|books|-34.8473,138.5034|2 Church Street, Port Adelaide|F||0–5|Library hours|it|1|||Baby Bounce and Storytime.||C
+Parks Library|books|-34.8586,138.5576|46 Trafford Street, Angle Park|F||0–5|Library hours|it|1|||Baby Bounce, stories and a toy library.||C
+Tea Tree Gully Library|books|-34.82847,138.69011|571 Montague Road, Modbury|F||0–5|Library hours|it|1|||Kids' sessions, a toy library, and Civic Park right outside.||C
+Hamra Centre Library|books|-34.93382,138.56188|1 Brooker Terrace, Hilton|F||0–5|Library hours|it|1|||Kids' programs and a toy library.||C
+Prospect Library (Payinthi)|books|-34.88606,138.59358|128 Prospect Road, Prospect|F||0–5|Library hours|it|1|||Bright new building with kids' corner and toys to borrow.||C
+Cove Civic Centre|books|-35.07729,138.5187|1 Ragamuffin Drive, Hallett Cove|F||0–5|Library hours|it|1|||Southern library with a toy library.||C
+Campbelltown Library|books|-34.88795,138.67845|171 Montacute Road, Newton|F||0–5|Library hours|it|1|||Library with toys to borrow.||C
+Aldinga Library|books|-35.2769,138.4610|11 Central Way, Aldinga Beach|F||0–5|Library hours|it|1|||Kids' sessions down south.||C
+Victor Harbor Library|books|-35.5572,138.6108|1 Bay Road, Victor Harbor|F||0–5|Library hours|it|1|||A dry spot on a wet beach holiday.||C
+Gumeracha Library|books|-34.8220,138.8864|45 Albert Street, Gumeracha|F||0–5|Library hours|it|1|||Small Hills library with kids' sessions.||C
+## classes
+Colonel Light KinderGym|class|-34.97336,138.5913|388 Goodwood Road, Cumberland Park|P|Pay per term|6 months – 5|Mon–Thu mornings in term|ibt|3|d=1234 term||Mini gym: climb, roll, balance, then a song.||G
+Burnside KinderGym|class|-34.91472,138.64229|256 Magill Road, Beulah Park|P|Pay per term|Walking to 5|Term only, check times|ibt|3|term ask||Little gym equipment for little gymnasts.||C
+Western Youth Centre KinderGym|class|-34.93218,138.55253|79 Marion Road, Cowandilla|P|Pay per term|0–5|Tue and Thu 9:30 and 10:45 in term|ibt|3|d=24 term|https://sacommunity.org/org/196010|KinderGym in the west, run by a proper gym club.||G
+Prospect and Enfield KinderGym|class|-34.87526,138.61418|84 Galway Avenue, Broadview|P|Term and member fees|0–5|Tue, Wed and Thu mornings in term|ibt|3|d=234 term|https://sacommunity.org/org/207561|All-ages and baby gym sessions in a church hall.||C
+Unley KinderGym|class|-34.95128,138.6154|87 Edmund Avenue, Unley|P|Check first|0–5|Mon, Tue and Wed in term|ibt|3|d=123 term|https://sacommunity.org/org/198112|Climbing, tumbling and singing in Unley.||C
+Goody KinderGym|class|-34.9506,138.5908|32 Rosa Street, Goodwood|P|$8 a family|0–5|Fridays in term|it|3|d=5 term|https://www.unley.sa.gov.au/Events-facilities/Facilities-venues/Community-Centres/Goodwood-Community-Centre/GCC-Children-and-families/Goody-Kindergym|Cheap and cheerful, with no whole-term sign-up.||G
+Mount Lofty KinderGym|class|-34.95747,138.74391|Swamp Road, Uraidla|P|Casual or term fees|0–5|Tue–Thu 9:15 and 10:15 in term|it|3|d=234 term|https://sacommunity.org/org/198400|Hills KinderGym in the show hall.||C
+Torrens Valley KinderGym|class|-34.82213,138.88609|Albert Street, Gumeracha|P|Check first|0–5|Mondays 9:30 in term|it|3|d=1 term|https://sacommunity.org/org/198726|Town hall KinderGym, with a baby class at 11.||C
+Athelstone KinderGym|class|~-34.88232,138.69164|Stradbroke Road, Newton|P|Check first|6 months – 5|Term only, check times|ibt|3|term ask||Movement and play for north-east families.||C
+Toddler Sense|class|~-34.8796,138.53388|WOW Sensory Centre, Woodville|P|Check the website|13 months – 3½|Set classes|ibt|2|term ask|https://www.babysensory.com.au/|Lights, music, bubbles and balance games.||G
+Tiny Twirls at Carisma Dance|class|~-34.96067,138.58082|Clarence Park|P|Check first|18 months – 3|Term classes|ib|2|term ask||First dance class. Mostly spinning.||C
+Mini Ivy Art School|class|-34.92408,138.56215|211 Henley Beach Road, Torrensville|P|Check first|3–6|Term classes|ib|1|term ask||Proper art classes for tiny artists.||C
+Salvos Playgroup, Pirie Street|class|-34.92553,138.61022|277 Pirie Street, Adelaide|P|Check first|0–5|Mon and Tue mornings in term|i|2|d=12 term||City playgroup for you and your toddler.||C
+Trinity Baptist Playgroup|class|~-34.9850,138.5890|Colonel Light Gardens|P|$5 a family|0–5|Tuesdays in term|i|2|d=2 term||Toys, craft and a cuppa.||C
+St David's Playgroup|class|~-34.8230,138.7100|Tea Tree Gully|P|Check first|0–5|Tuesdays in term|i|2|d=2 term||North-east playgroup.||C
+## more fenced playgrounds
+Windsor Grove Playground|playground|pg:node/3760174548|Windsor Grove, Windsor Gardens|F||1–6|Any time|of|2|||Small, fenced and pitched at little ones.||G
+Bentley Reserve|playground|pg:way/1216236725|Valiant Road, Holden Hill|F||1–10|Any time|of|2|||Fenced and shaded, with tennis courts next door.||G
+Dove Street Playground|playground|pg:way/839785751|Dove Street, Thebarton|F||1–8|Any time|of|2|||Quiet, tucked away, fenced and shaded.||G
+Frasers Reserve|playground|pg:node/1182458321|Riverdale Road, Myrtle Bank|F||1–8|Any time|o|2|||Leafy little park on quiet streets.||G
+Glover Playground South|playground|pg:way/255168688|South Terrace, Adelaide|F||1–10|Any time|o|3|||City parklands playground with big old trees.||G
+Grant Place Reserve|playground|pg:node/1444611637|Grant Place, Flinders Park|F||1–8|Any time|o|2|||Playground with a tiny street library for swapping books.||G
+Old Gum Tree Reserve|playground|pg:node/12866223708|Macfarlane Street, Glenelg North|F||1–12|Any time|o|3|||Big flying fox, and the tree where South Australia officially began.||G
+Prospect Gardens|playground|pg:node/7922764953|East Terrace, Nailsworth|F||1–8|Any time|o|2|||Backstreet park that's great for a playdate.||G
+Rex Jones Playground|playground|pg:way/1144235311|Daly Street, North Plympton|F||1–10|Any time|of|2|||Fenced, with loads of shady trees.||G
+St Morris Reserve|playground|pg:node/1960086050|Thomas Avenue, St Morris|F||1–10|Any time|of|2|||Fenced, shaded, with toilets. The full set.||G
+Matthew Road Reserve|playground|pg:way/697102535|Matthew Road, Nairne|F||1–10|Any time|o|2|||Hidden Hills playground where you can sit and still see everything.||G
+## more libraries
+Hutt Street Library|books|-34.93343,138.61217|235 Hutt Street, Adelaide|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Norwood Library|books|-34.92155,138.63164|The Parade, Norwood|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Walkerville Library|books|-34.89765,138.61454|Walkerville Terrace, Walkerville|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Greenacres Library|books|-34.87014,138.63742|Fosters Road, Greenacres|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Enfield Library|books|-34.8533,138.6017|Kingston Crescent, Enfield|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Ingle Farm Library|books|-34.8324,138.64893|Ingle Farm|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Para Hills Library|books|-34.81108,138.65266|Wilkinson Road, Para Hills|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Mawson Lakes Library|books|-34.81096,138.61709|Mawson Lakes|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Playford Library|books|-34.66954,138.68041|Peachey Road, Munno Para|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Gawler Library|books|-34.5993,138.74941|Gawler|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Hindmarsh Library|books|-34.90574,138.57357|Port Road, Hindmarsh|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Woodville Library|books|-34.87881,138.53828|Woodville Road, Woodville|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+West Lakes Library|books|-34.87903,138.49449|Charles Street, West Lakes|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Semaphore Library|books|-34.83882,138.48123|Institute Lane, Semaphore|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Glenelg Library|books|-34.97971,138.51221|Glenelg|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Brighton Library|books|-35.01667,138.52012|Brighton|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Marion Cultural Centre Library|books|-35.01356,138.5434|Oaklands Park|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Park Holme Library|books|-34.99175,138.5555|1 Duncan Avenue, Park Holme|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Blackwood Library|books|-35.01962,138.61507|4 Young Street, Blackwood|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+The Hub Library|books|-35.07425,138.59296|Aberfoyle Park|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Woodcroft Library|books|-35.11363,138.54608|Woodcroft|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Noarlunga Library|books|-35.14007,138.49673|Noarlunga Centre|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Seaford Library|books|-35.18753,138.48158|Seaford|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Mount Barker Library|books|-35.06913,138.855|Mount Barker|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Woodside Library|books|-34.95398,138.87504|Woodside|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Strathalbyn Library|books|-35.25684,138.89008|Strathalbyn|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Murray Bridge Library|books|-35.11858,139.27865|Murray Bridge|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C
+Tanunda Library|books|-34.52463,138.95882|Murray Street, Tanunda|F||0–5|Library hours|i|1|||Local library with free kids' books.|Most council libraries run free story sessions in term. Ask for the times.|C

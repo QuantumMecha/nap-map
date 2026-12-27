@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nap Map</title>
+<meta name="description" content="Free and paid things to do with a toddler in and around Adelaide, on a map.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%231d2a5b'/%3E%3Cpath fill='%23ffd23f' d='M20 5a11 11 0 1 0 7 15A9.5 9.5 0 0 1 20 5z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@600;800&family=Nunito+Sans:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="vendor/MarkerCluster.css">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body data-view="list">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="8" cy="16" r="5"/><circle cx="17.5" cy="16.5" r="4"/><circle cx="13" cy="7.5" r="4"/></symbol>
+  <symbol id="i-animals" viewBox="0 0 24 24"><ellipse cx="5.5" cy="11" rx="2.1" ry="2.8"/><ellipse cx="10" cy="6.5" rx="2.2" ry="3"/><ellipse cx="15" cy="6.8" rx="2.2" ry="3"/><ellipse cx="19" cy="11.5" rx="2.1" ry="2.8"/><path d="M12.2 11.500c3 0 5.6 3.6 5.3 6.2-.3 2.3-3 1.8-5.3 1.800s-5 .6-5.3-1.700c-.3-2.7 2.3-6.3 5.3-6.300z"/></symbol>
+  <symbol id="i-trains" viewBox="0 0 24 24"><path d="M3 4h8v2h-1v4h4V6h3v4c2.2.4 4 2.2 4 4.500V17H3zM6 6v4h2V6z" fill-rule="evenodd"/><circle cx="7" cy="18.5" r="2.5"/><circle cx="17" cy="18.5" r="2.5"/></symbol>
+  <symbol id="i-water" viewBox="0 0 24 24"><path d="M12 2.500c3.5 4.2 5.5 7 5.5 9.700a5.5 5.5 0 0 1-11 0c0-2.7 2-5.5 5.5-9.700z"/><path d="M2.5 20c2-1.8 4-1.8 6 0s4.5 1.8 6.5 0 4.5-1.8 6.5 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-playground" viewBox="0 0 24 24"><path d="M5 21V4h6v3c0 7 4 11 10 11.5" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 10h5M5 15h6" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+  <symbol id="i-nature" viewBox="0 0 24 24"><path d="M12 2.500c4 0 6.5 2.7 6.5 5.6 1.5.9 2.3 2.3 2.3 3.9 0 2.8-2.4 4.7-5.3 4.700h-2V22h-3v-5.300h-2c-2.9 0-5.3-1.9-5.3-4.7 0-1.6.8-3 2.3-3.900C5.5 5.2 8 2.5 12 2.500z"/></symbol>
+  <symbol id="i-beach" viewBox="0 0 24 24"><path d="M3 11.500C4 6 8 3 12.5 3S21 6 21.5 11.500c-1.6-1.3-3.2-1.3-4.7 0-1.5-1.3-3.2-1.3-4.7 0-1.5-1.3-3-1.3-4.5 0-1.5-1.3-3-1.3-4.6 0z"/><path d="M12.2 11v9.500M5 21h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-books" viewBox="0 0 24 24"><path d="M11 6.200C8.5 4.3 5.5 4 2.5 4.500v13.700c3-.5 6-.2 8.5 1.600zM13 6.200c2.5-1.9 5.5-2.2 8.5-1.700v13.700c-3-.5-6-.2-8.5 1.600z"/></symbol>
+  <symbol id="i-arts" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.7 0 2.3-1 2-2.3-.4-1.7.6-2.7 2.2-2.700H18a3.5 3.5 0 0 0 3.5-3.600C21.3 7 17.2 3 12 3zM7 13.800a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.400zm3-4.800a1.7 1.7 0 1 1 0-3.400A1.7 1.7 0 0 1 10 9zm5.5.3a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.400z" fill-rule="evenodd"/></symbol>
+  <symbol id="i-class" viewBox="0 0 24 24"><circle cx="12" cy="4.8" r="2.8"/><path d="M4 7.500l5.5 3.700h5L20 7.500M12 11v4.500M12 15.500l-4.5 5.500M12 15.500l4.5 5.5" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.700A2.7 2.7 0 1 1 12 6.300a2.7 2.7 0 0 1 0 5.400z"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M3.5 6h1M3.5 12h1M3.5 18h1" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-week" viewBox="0 0 24 24"><path d="M7 1.800v3h10v-3h2.300v3H21a1.5 1.5 0 0 1 1.5 1.500V20a1.5 1.5 0 0 1-1.5 1.500H3A1.5 1.5 0 0 1 1.5 20V6.300A1.5 1.5 0 0 1 3 4.800h1.700v-3zM4 10v9h16v-9z" fill-rule="evenodd"/></symbol>
+  <symbol id="i-stamp" viewBox="0 0 24 24"><path d="M12 1.500l3 3 4.2-.7.7 4.2 3 3.5-3 3.5-.7 4.2-4.2-.7-3 3-3-3-4.2.7-.7-4.2-3-3.5 3-3.5.7-4.2 4.2.7zM7.5 12l3.3 3.3 6-6.3" fill-rule="evenodd"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21C5 15.5 2 12.3 2 8.300A5.2 5.2 0 0 1 12 6a5.2 5.2 0 0 1 10 2.300c0 4-3 7.2-10 12.700z"/></symbol>
+  <symbol id="i-sheep" viewBox="0 0 100 76">
+    <g stroke="#1d2a5b" stroke-width="7" stroke-linecap="round"><path d="M34 56v15M46 58v14M62 58v14M73 55v15"/></g>
+    <path fill="#fff" stroke="#1d2a5b" stroke-width="3.5" d="M30 60c-9 1-15-6-12-14-8-4-8-15 1-18 0-10 11-15 19-9 5-9 18-9 23-1 9-4 19 3 17 12 9 3 10 15 2 19 1 9-9 14-16 9-6 7-16 7-20 1-5 4-11 4-14 1z"/>
+    <path fill="#1d2a5b" d="M74 24c1-7 18-7 21 1 2 8-2 19-9 20-9 1-14-11-12-21z"/>
+    <path fill="#1d2a5b" d="M75 26c-6-1-9 2-10 6 5 2 9 1 11-1z"/>
+    <path class="eye" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" d="M80 31c1.5 1.6 3.5 1.6 5 0M88 31c1 1.3 2.5 1.3 3.5 0"/>
+    <path fill="#fff" stroke="#1d2a5b" stroke-width="3" d="M75 24c-3-6 3-10 7-7 3-4 10-3 10 2 4 1 3 6-1 6-5-2-11-2-16-1z"/>
+  </symbol>
+</svg>
+
+<header class="head">
+  <h1>Nap Map</h1>
+  <p id="today" role="status">Fun for toddlers around Adelaide, so everyone sleeps.</p>
+  <svg id="sky" viewBox="0 0 80 80" aria-hidden="true">
+    <g class="sun"><g stroke="#1d2a5b" stroke-width="4" stroke-linecap="round"><path d="M40 4v7M40 69v7M4 40h7M69 40h7M14.5 14.500l5 5M60.5 60.500l5 5M14.5 65.500l5-5M60.5 19.500l5-5"/></g><circle cx="40" cy="40" r="23" fill="#ffd23f" stroke="#1d2a5b" stroke-width="4"/><circle cx="32" cy="37" r="2.6" fill="#1d2a5b"/><circle cx="48" cy="37" r="2.6" fill="#1d2a5b"/><path d="M31 45c4 7 14 7 18 0" fill="none" stroke="#1d2a5b" stroke-width="3.5" stroke-linecap="round"/></g>
+    <g class="moon"><path d="M50 9a32 32 0 1 0 21 43A27 27 0 0 1 50 9z" fill="#ffd23f" stroke="#1d2a5b" stroke-width="4" stroke-linejoin="round"/><path d="M22 41c2 2.5 5 2.5 7 0M36 45c2 2.5 5 2.5 7 0M27 55c3 3 7 3 10 1" fill="none" stroke="#1d2a5b" stroke-width="3" stroke-linecap="round"/></g>
+  </svg>
+</header>
+
+<nav class="tabs" aria-label="Sections">
+  <button type="button" data-go="map" class="only-small"><svg><use href="#i-map"/></svg>Map</button>
+  <button type="button" data-go="list"><svg><use href="#i-list"/></svg>Places</button>
+  <button type="button" data-go="sheep"><svg class="sheepy"><use href="#i-sheep"/></svg>Pick for me</button>
+  <button type="button" data-go="week"><svg><use href="#i-week"/></svg>By day</button>
+  <button type="button" data-go="stamps"><svg><use href="#i-stamp"/></svg>Stamps</button>
+</nav>
+
+<section class="filters" aria-label="Filters">
+  <div class="line">
+    <input id="search" type="search" placeholder="Place or suburb" aria-label="Search a place or suburb" autocomplete="off">
+    <div class="money" role="group" aria-label="Cost">
+      <button type="button" data-money="" aria-pressed="true">All</button><button type="button" data-money="free" aria-pressed="false">Free</button><button type="button" data-money="paid" aria-pressed="false">Paid</button>
+    </div>
+  </div>
+  <div id="kinds" class="kinds" role="group" aria-label="Kind of place"></div>
+  <div id="flags" class="chips" role="group" aria-label="Only show"></div>
+  <div class="line from">
+    <label for="from">Start from</label>
+    <input id="from" list="suburbs" placeholder="your suburb" autocomplete="off">
+    <datalist id="suburbs"></datalist>
+    <button id="locate" type="button">Use my spot</button>
+    <select id="within" aria-label="How far" hidden><option value="">Any distance</option><option value="5">5 km</option><option value="10">10 km</option><option value="25">25 km</option></select>
+  </div>
+  <p id="hint" role="status" hidden></p>
+</section>
+
+<main id="content" tabindex="-1"></main>
+<div class="mapwrap">
+  <div id="map" aria-label="Map of activities"></div>
+  <article id="card" hidden aria-live="polite"></article>
+</div>
+
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/leaflet.markercluster.js"></script>
+<script src="data.js?v=1"></script>
+<script src="playgrounds.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
